@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Affirmations_RS</string>
+    <string name="affirmation_1">I am strong.</string>
+    <string name="affirmation_2">I believe in myself.</string>
+    <string name="affirmation_3">Each day is a new opportunity.</string>
+    <string name="affirmation_4">I am capable of learning and growing.</string>
+    <string name="affirmation_5">Calmness begins within me.</string>
+    <string name="affirmation_6">Small steps lead to big progress.</string>
+
+    <string name="affirmation_image_desc">Affirmation illustration</string>
+</resources>

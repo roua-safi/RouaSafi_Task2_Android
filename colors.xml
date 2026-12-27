@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="affirmation_screen_bg">#FDF7F2</color>
+    <color name="affirmation_card_bg">#F7E7DF</color>
+    <color name="affirmation_text">#241D1B</color>
+</resources>
